@@ -43,7 +43,7 @@ Browser-loaded stock imagery is illustrative. Review cropping, image availabilit
 - https://www.pexels.com/photo/34471645/
 
 ## Homepage hero
-- User-supplied AdobeStock_634917125.webp, bundled locally as assets/img/lund-home-hero.webp. Confirm usage rights before publication.
+- User-supplied AdobeStock_459471032.jpeg (father reading with two children on a sofa), bundled as assets/img/lund-home-hero.webp (2576 × 1715, desktop and tablet) and assets/img/lund-home-hero-mobile.webp (1200 × 1300 portrait crop for phones). Confirm usage rights before publication.
 
 ## Services hero
 - User-supplied AdobeStock_471301097.webp, bundled locally as assets/img/lund-services-hero.webp. Confirm usage rights before publication.

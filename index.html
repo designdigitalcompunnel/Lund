@@ -658,7 +658,34 @@ img.lund-photo-subject{object-fit:cover!important;object-position:var(--lund-pho
 img.lund-photo-subject[src*="/photos/34471645/"],.ip-about-photo img[src*="/photos/34471645/"]{object-position:var(--lund-photo-position,50% 85%)!important}
 img.lund-photo-subject[src*="/photos/12750687/"],.ip-topic-art img[src*="/photos/12750687/"]{object-position:var(--lund-photo-position,50% 86%)!important}
 </style>
-</head>
+<style id="lund-hero-photo-framing">
+/* Hero photo: keep all three faces visible at every width.
+   Desktop (1081px+): full-bleed cover; the focal point keeps faces right of the copy.
+   Tablet and phone: the stacked copy and cards cover the photo, so it becomes a
+   full-width band below the nav, with the copy flowing underneath. */
+.topshell .topshell-bg img.port-hero-background{object-position:0% 35%}
+.topshell .topshell-bg img.port-hero-background{filter:brightness(1.12) saturate(1.1) contrast(1.02)}
+.hero .lede{font-weight:400;text-shadow:0 2px 12px rgba(10,16,22,.9),0 1px 3px rgba(10,16,22,.85)}
+@media (min-width:1081px){
+  .topshell-bg::after{background:
+    radial-gradient(60% 40% at 22% 66%, rgba(10,16,22,.42) 0%, rgba(10,16,22,0) 100%),
+    radial-gradient(85% 85% at 12% 55%, rgba(10,16,22,.5) 0%, rgba(14,22,30,.22) 50%, rgba(18,29,38,0) 85%),
+    linear-gradient(90deg, rgba(10,16,22,.22) 0%, rgba(10,16,22,0) 60%),
+    radial-gradient(60% 50% at 92% 8%, rgba(198,83,47,.16), transparent 70%),
+    linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(18,29,38,0) 35%, rgba(18,29,38,.1) 70%, rgba(12,20,27,.88) 100%)}
+}
+@media (min-width:1600px) and (max-width:2199px){.topshell .topshell-bg img.port-hero-background{transform:scale(1.12);transform-origin:0% 30%}}
+@media (max-width:1080px){
+  .topshell{padding-top:calc(130px + 100vw * 1715 / 2576 + 28px)}
+  .topshell-bg{top:130px;left:0;right:0;bottom:auto;height:auto;aspect-ratio:2576/1715}
+  .topshell-bg::after{background:linear-gradient(180deg,rgba(10,16,22,0) 0%,rgba(10,16,22,0) 62%,rgba(12,20,27,.92) 100%)}
+  .topshell .topshell-bg img.port-hero-background{object-position:50% 50%}
+}
+@media (max-width:680px){
+  .topshell{padding-top:calc(80px + 100vw * 1300 / 1200 + 26px)}
+  .topshell-bg{top:80px;aspect-ratio:1200/1300}
+}
+</style></head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <a class="skip" href="#main">Skip to content</a>
@@ -707,7 +734,7 @@ img.lund-photo-subject[src*="/photos/12750687/"],.ip-topic-art img[src*="/photos
 </div>
 <main id="main">
 <section aria-labelledby="hero-h" class="topshell on-dark" id="top">
-<div class="topshell-bg"><img alt="A mother holding her baby" class="port-hero-background" fetchpriority="high" src="assets/img/lund-home-hero.webp"/></div>
+<div class="topshell-bg"><picture><source media="(max-width: 680px)" srcset="assets/img/lund-home-hero-mobile.webp"/><img alt="A father reading a picture book with his two young children on a sofa" class="port-hero-background" fetchpriority="high" height="1715" src="assets/img/lund-home-hero.webp" width="2576"/></picture></div>
 <div aria-hidden="true" class="topshell-grain"></div>
 <svg aria-hidden="true" class="river-art" preserveaspectratio="none" viewbox="0 0 1440 500">
 <path class="draw" d="M-20 380 C 180 300, 300 460, 520 380 S 860 250, 1040 330 S 1300 440, 1470 340"></path>
